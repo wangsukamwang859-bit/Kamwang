@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Mongmong ♡ — A Little Digital Garden</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Caveat:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/frontend/styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/frontend/vendor/three.module.min.js",
+        "three/addons/": "/frontend/vendor/addons/"
+      }
+    }
+  </script>
+  <script type="module" src="/frontend/js/main.js"></script>
+</head>
+<body>
+  <!-- Continuous Floating Petals, Delicate Hearts & Twinkling Stars -->
+  <canvas id="floatingAtmosphere" class="floating-atmosphere" aria-hidden="true"></canvas>
+
+  <!-- Animated Wax-Sealed Envelope Entrance -->
+  <div id="envelopeOverlay" class="envelope-overlay" role="dialog" aria-modal="true" aria-labelledby="envelopeTitle">
+    <div class="envelope-stage">
+      <p class="envelope-pre">A tiny digital world, made with love</p>
+      <h1 id="envelopeTitle" class="envelope-heading">For my <em>mongmong</em> ♡</h1>
+
+      <button id="envelopeButton" class="envelope" type="button" aria-label="Open love letter envelope">
+        <span class="env-back"></span>
+        <span class="env-letter-peek">
+          <span class="peek-title">For my mongmong ♡</span>
+          <span class="peek-line">If I could send you a little piece of happiness...</span>
+        </span>
+        <span class="env-pocket"></span>
+        <span class="env-flap"></span>
+        <span class="wax-seal" aria-hidden="true">♡</span>
+      </button>
+
+      <p class="envelope-hint">Click the envelope to open your letter &amp; bouquet</p>
+    </div>
+  </div>
+
+  <!-- Top Translucent Navigation -->
+  <header class="hud-top">
+    <a href="#bouquetSection" class="brand-badge">
+      <span class="dot" aria-hidden="true"></span>
+      <span>For my mongmong ♡</span>
+    </a>
+
+    <nav class="hud-nav" aria-label="Page sections">
+      <a href="#bouquetSection" class="pill-btn">Bouquet</a>
+      <a href="#reasonsSection" class="pill-btn">Why You’re Special</a>
+      <a href="#albumSection" class="pill-btn">Polaroids</a>
+      <a href="#nightSkySection" class="pill-btn">Night Sky</a>
+      <button type="button" id="replayEnvelopeBtn" class="pill-btn pill-blush">Open Envelope</button>
+    </nav>
+  </header>
+
+  <main class="storybook">
+    <!-- Chapter 1: 3D Realistic Gerbera Bouquet + Love Letter -->
+    <section id="bouquetSection" class="bouquet-section">
+      <div id="bouquetStage" class="bouquet-stage" aria-label="Interactive 3D bouquet of vibrant blue and white gerbera daisies"></div>
+
+      <!-- 3D Camera Controls -->
+      <div class="stage-controls">
+        <div class="preset-group" role="group" aria-label="Camera angles">
+          <button type="button" class="pill-btn is-active" data-camera-preset="front">Front</button>
+          <button type="button" class="pill-btn" data-camera-preset="closeup">Macro</button>
+          <button type="button" class="pill-btn" data-camera-preset="top">Crown</button>
+        </div>
+        <button type="button" id="zoomInBtn" class="pill-btn icon-pill" title="Zoom in" aria-label="Zoom in">+</button>
+        <button type="button" id="zoomOutBtn" class="pill-btn icon-pill" title="Zoom out" aria-label="Zoom out">−</button>
+        <button type="button" id="toggleRotateBtn" class="pill-btn is-active">Auto-Turn</button>
+        <button type="button" id="rearrangeBtn" class="pill-btn">Re-Arrange</button>
+        <button type="button" id="toggleNoteBtn" class="pill-btn">Hide Letter</button>
+      </div>
+
+      <!-- Love Letter Glass Card -->
+      <aside id="noteDrawer" class="note-drawer" aria-labelledby="noteDedication">
+        <div class="note-ribbon" aria-hidden="true">✿</div>
+        <p id="noteEyebrow" class="note-eyebrow">A little love letter</p>
+        <h2 id="noteDedication" class="note-title">For my mongmong ♡</h2>
+        <p id="noteMessage" class="note-body"></p>
+        <p id="noteSignature" class="note-signature"></p>
+        <p class="note-tip">Drag the bouquet to turn · Click a Polaroid on the table</p>
+      </aside>
+
+      <a href="#reasonsSection" class="scroll-cue" aria-label="Scroll to Reasons why you're special">
+        <span>scroll gently</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    </section>
+
+    <!-- Chapter 2: Reasons Why You're Special -->
+    <section id="reasonsSection" class="chapter reasons-section">
+      <div class="chapter-inner">
+        <header class="chapter-header">
+          <p class="chapter-kicker">Little truths I hold close</p>
+          <h2 class="chapter-title">Reasons why you’re special</h2>
+          <p class="chapter-sub">Tap any card to open a quiet note, or add a new memory whenever you feel like it.</p>
+          <div class="chapter-actions">
+            <button id="revealAllReasonsBtn" type="button" class="pill-btn">Open All Cards</button>
+            <button id="toggleAddReasonBtn" type="button" class="pill-btn pill-blush">+ Add a Reason</button>
+          </div>
+        </header>
+
+        <form id="addReasonForm" class="add-reason-card glass-card" hidden>
+          <input id="reasonTitleInput" type="text" placeholder="A short title (e.g., Your sleepy voice)" maxlength="80" required>
+          <textarea id="reasonDetailInput" rows="2" placeholder="Write why it makes you smile..." maxlength="260" required></textarea>
+          <div class="form-row">
+            <select id="reasonAccentSelect" aria-label="Card color">
+              <option value="blush">Blush Pink</option>
+              <option value="blue">Baby Blue</option>
+              <option value="lavender">Soft Lavender</option>
+              <option value="ivory">Warm Ivory</option>
+            </select>
+            <button type="submit" class="pill-btn is-active">Save Reason ♡</button>
+          </div>
+        </form>
+
+        <div id="reasonsGrid" class="reasons-grid"></div>
+      </div>
+    </section>
+
+    <!-- Chapter 3: Polaroid Photo Gallery -->
+    <section id="albumSection" class="chapter album-section">
+      <div class="chapter-inner">
+        <header class="chapter-header">
+          <p class="chapter-kicker">Us, kept in frames</p>
+          <h2 class="chapter-title">Our Polaroid Album</h2>
+          <p class="chapter-sub">Click any Polaroid to view it up close, or click a handwritten caption to edit it.</p>
+          <div class="chapter-actions">
+            <label class="pill-btn pill-blush upload-label">
+              <span>+ Add Photo</span>
+              <input id="photoUploadInput" type="file" accept="image/*" hidden>
+            </label>
+          </div>
+        </header>
+
+        <div id="albumGrid" class="album-grid"></div>
+      </div>
+    </section>
+
+    <!-- Chapter 4: Romantic Night-Sky Section -->
+    <section id="nightSkySection" class="chapter night-section">
+      <div class="chapter-inner">
+        <header class="chapter-header">
+          <p class="chapter-kicker">Under the same moon</p>
+          <h2 class="chapter-title">A Quiet Night Sky for You</h2>
+          <p class="chapter-sub">Tap the glowing constellation stars to read a wish, or tap the sky to send a shooting star.</p>
+        </header>
+
+        <div class="night-sky-card glass-card">
+          <canvas id="nightSkyCanvas" class="night-sky-canvas" aria-label="Interactive night sky with glowing moon and stars"></canvas>
+          <div class="wish-overlay">
+            <div class="wish-copy">
+              <span id="wishStarLabel" class="wish-tag">Star I</span>
+              <p id="wishStarText" class="wish-text"></p>
+            </div>
+            <button id="makeWishBtn" type="button" class="pill-btn pill-lavender">Send a Shooting Star ✦</button>
+          </div>
+        </div>
+
+        <footer class="love-footer">
+          <p>Made softly for <em>mongmong</em> · with blue &amp; white gerberas, Polaroids, and Powfu on repeat ♡</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Size Polaroid Lightbox -->
+  <div id="lightboxView" class="lightbox" hidden>
+    <div id="lightboxBackdrop" class="lightbox-backdrop"></div>
+    <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close photo">✕</button>
+    <button id="lightboxPrev" class="lightbox-nav prev" type="button" aria-label="Previous photo">‹</button>
+    <figure class="lightbox-polaroid">
+      <span class="washi-tape tape-sky"></span>
+      <img id="lightboxImg" src="" alt="Full memory">
+      <figcaption id="lightboxCaption" class="lightbox-caption"></figcaption>
+    </figure>
+    <button id="lightboxNext" class="lightbox-nav next" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <!-- Persistent Mini Music Player -->
+  <footer class="music-dock" aria-label="Background music player">
+    <button id="musicToggleBtn" class="music-play-btn" type="button" aria-label="Play music">▶</button>
+    <div class="music-meta">
+      <div class="music-track">Powfu — <em>a castle by the sea</em> <span class="repeat-pill">∞ Repeat</span></div>
+      <div id="musicStatus" class="music-status" aria-live="polite">Ready</div>
+    </div>
+    <label class="volume-wrap" aria-label="Music volume">
+      <span aria-hidden="true">♫</span>
+      <input id="volumeSlider" type="range" min="0" max="100" value="72">
+    </label>
+    <label class="upload-pill" title="Optional: save a local MP3/M4A file on the server for offline repeat playback">
+      <span>Add MP3</span>
+      <input id="localAudioUpload" type="file" accept="audio/*" hidden>
+    </label>
+  </footer>
+
+  <audio id="localAudio" loop preload="auto"></audio>
+  <div id="ytPlayerMount" class="yt-hidden" aria-hidden="true"></div>
+</body>
+</html>

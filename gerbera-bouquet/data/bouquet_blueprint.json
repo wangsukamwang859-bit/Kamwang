@@ -1,0 +1,2237 @@
+{
+  "version": 2,
+  "seed": 20260412,
+  "variants": {
+    "sapphire": {
+      "name": "sapphire",
+      "label": "Electric Sapphire Gerbera",
+      "petalBase": "#082ca8",
+      "petalMid": "#1468ff",
+      "petalTip": "#6bb8ff",
+      "petalGlow": "#1a6cff",
+      "petalVein": "#062182",
+      "discCenter": "#080e24",
+      "discRing": "#182c61",
+      "pollen": "#ffd15c"
+    },
+    "cerulean": {
+      "name": "cerulean",
+      "label": "Vibrant Azure Sky Gerbera",
+      "petalBase": "#0d4ed4",
+      "petalMid": "#2893ff",
+      "petalTip": "#a6dcff",
+      "petalGlow": "#2e96ff",
+      "petalVein": "#0a3ba3",
+      "discCenter": "#0c1738",
+      "discRing": "#1d3d78",
+      "pollen": "#ffe074"
+    },
+    "cobalt_velvet": {
+      "name": "cobalt_velvet",
+      "label": "Rich Royal Cobalt Gerbera",
+      "petalBase": "#061d82",
+      "petalMid": "#0f52eb",
+      "petalTip": "#4b9bff",
+      "petalGlow": "#1554e6",
+      "petalVein": "#04145e",
+      "discCenter": "#060b1c",
+      "discRing": "#13224a",
+      "pollen": "#f7c948"
+    },
+    "ivory_white": {
+      "name": "ivory_white",
+      "label": "Radiant Snow-Ivory Gerbera",
+      "petalBase": "#dce9e2",
+      "petalMid": "#fbfdff",
+      "petalTip": "#ffffff",
+      "petalGlow": "#eef6ff",
+      "petalVein": "#d6e2ec",
+      "discCenter": "#192014",
+      "discRing": "#394823",
+      "pollen": "#ffcb42"
+    },
+    "pearl_white": {
+      "name": "pearl_white",
+      "label": "Luminous Pearl Gerbera",
+      "petalBase": "#dce9fb",
+      "petalMid": "#fafcff",
+      "petalTip": "#ffffff",
+      "petalGlow": "#f2f8ff",
+      "petalVein": "#d8e4f2",
+      "discCenter": "#222b18",
+      "discRing": "#4e5f2e",
+      "pollen": "#ffd95e"
+    }
+  },
+  "domeCenter": [
+    0.0,
+    1.48,
+    0.14
+  ],
+  "waistY": -0.45,
+  "flowers": [
+    {
+      "id": "gerbera_00",
+      "variant": "sapphire",
+      "headPos": [
+        0.2361,
+        2.9384,
+        0.6453
+      ],
+      "normal": [
+        0.1023,
+        0.9275,
+        0.3595
+      ],
+      "stemMid": [
+        0.1627,
+        1.3642,
+        0.3681
+      ],
+      "stemWaist": [
+        0.0075,
+        -0.45,
+        0.0567
+      ],
+      "stemBase": [
+        -0.0139,
+        -1.9433,
+        0.0332
+      ],
+      "scale": 1.1956,
+      "roll": 1.6004,
+      "outerPetals": 33,
+      "midPetals": 27,
+      "innerPetals": 19,
+      "swayPhase": 1.4089,
+      "swaySpeed": 0.9432,
+      "swayAmp": 0.0148
+    },
+    {
+      "id": "gerbera_01",
+      "variant": "ivory_white",
+      "headPos": [
+        -0.3607,
+        2.7623,
+        0.975
+      ],
+      "normal": [
+        -0.1493,
+        0.86,
+        0.4881
+      ],
+      "stemMid": [
+        -0.248,
+        1.2762,
+        0.5088
+      ],
+      "stemWaist": [
+        -0.0275,
+        -0.45,
+        0.0704
+      ],
+      "stemBase": [
+        -0.0049,
+        -1.8271,
+        0.0219
+      ],
+      "scale": 1.185,
+      "roll": 2.245,
+      "outerPetals": 33,
+      "midPetals": 26,
+      "innerPetals": 22,
+      "swayPhase": 2.2471,
+      "swaySpeed": 0.6928,
+      "swayAmp": 0.0222
+    },
+    {
+      "id": "gerbera_02",
+      "variant": "cerulean",
+      "headPos": [
+        0.0311,
+        2.9884,
+        0.0498
+      ],
+      "normal": [
+        0.013,
+        0.9949,
+        0.0998
+      ],
+      "stemMid": [
+        -0.0326,
+        1.3892,
+        -0.0322
+      ],
+      "stemWaist": [
+        0.001,
+        -0.45,
+        -0.0027
+      ],
+      "stemBase": [
+        -0.0017,
+        -1.9697,
+        0.0049
+      ],
+      "scale": 1.1854,
+      "roll": 5.5667,
+      "outerPetals": 32,
+      "midPetals": 24,
+      "innerPetals": 21,
+      "swayPhase": 1.6425,
+      "swaySpeed": 1.1495,
+      "swayAmp": 0.0268
+    },
+    {
+      "id": "gerbera_03",
+      "variant": "pearl_white",
+      "headPos": [
+        0.4556,
+        2.7474,
+        1.1888
+      ],
+      "normal": [
+        0.1917,
+        0.7875,
+        0.5857
+      ],
+      "stemMid": [
+        0.2993,
+        1.2687,
+        0.6269
+      ],
+      "stemWaist": [
+        0.0474,
+        -0.45,
+        0.118
+      ],
+      "stemBase": [
+        0.0247,
+        -2.2294,
+        0.0707
+      ],
+      "scale": 1.1984,
+      "roll": 4.693,
+      "outerPetals": 32,
+      "midPetals": 24,
+      "innerPetals": 18,
+      "swayPhase": 3.1324,
+      "swaySpeed": 1.0889,
+      "swayAmp": 0.02
+    },
+    {
+      "id": "gerbera_04",
+      "variant": "cobalt_velvet",
+      "headPos": [
+        -0.766,
+        2.7842,
+        0.4442
+      ],
+      "normal": [
+        -0.3541,
+        0.8918,
+        0.2817
+      ],
+      "stemMid": [
+        -0.2945,
+        1.2871,
+        0.1947
+      ],
+      "stemWaist": [
+        -0.0398,
+        -0.45,
+        0.0111
+      ],
+      "stemBase": [
+        0.025,
+        -1.947,
+        -0.0172
+      ],
+      "scale": 1.15,
+      "roll": 4.9193,
+      "outerPetals": 34,
+      "midPetals": 26,
+      "innerPetals": 22,
+      "swayPhase": 0.2455,
+      "swaySpeed": 1.0781,
+      "swayAmp": 0.0199
+    },
+    {
+      "id": "gerbera_05",
+      "variant": "ivory_white",
+      "headPos": [
+        0.7939,
+        2.8581,
+        0.2062
+      ],
+      "normal": [
+        0.359,
+        0.9178,
+        0.1698
+      ],
+      "stemMid": [
+        0.3988,
+        1.3241,
+        0.0796
+      ],
+      "stemWaist": [
+        0.0265,
+        -0.45,
+        0.0077
+      ],
+      "stemBase": [
+        -0.0456,
+        -1.9658,
+        0.0047
+      ],
+      "scale": 1.0032,
+      "roll": 5.3969,
+      "outerPetals": 30,
+      "midPetals": 25,
+      "innerPetals": 20,
+      "swayPhase": 5.6324,
+      "swaySpeed": 0.7546,
+      "swayAmp": 0.0176
+    },
+    {
+      "id": "gerbera_06",
+      "variant": "sapphire",
+      "headPos": [
+        -0.2984,
+        2.5822,
+        1.4533
+      ],
+      "normal": [
+        -0.13,
+        0.6829,
+        0.7189
+      ],
+      "stemMid": [
+        -0.2045,
+        1.1861,
+        0.633
+      ],
+      "stemWaist": [
+        -0.0296,
+        -0.45,
+        0.1046
+      ],
+      "stemBase": [
+        -0.0125,
+        -2.0449,
+        0.0152
+      ],
+      "scale": 1.1018,
+      "roll": 0.8756,
+      "outerPetals": 31,
+      "midPetals": 26,
+      "innerPetals": 20,
+      "swayPhase": 0.5295,
+      "swaySpeed": 1.1217,
+      "swayAmp": 0.027
+    },
+    {
+      "id": "gerbera_07",
+      "variant": "pearl_white",
+      "headPos": [
+        -0.4914,
+        2.9626,
+        -0.2813
+      ],
+      "normal": [
+        -0.2339,
+        0.9702,
+        -0.0634
+      ],
+      "stemMid": [
+        -0.1776,
+        1.3763,
+        -0.0933
+      ],
+      "stemWaist": [
+        -0.0404,
+        -0.45,
+        -0.0304
+      ],
+      "stemBase": [
+        -0.0078,
+        -2.1976,
+        -0.0
+      ],
+      "scale": 1.1263,
+      "roll": 2.7051,
+      "outerPetals": 33,
+      "midPetals": 25,
+      "innerPetals": 20,
+      "swayPhase": 5.2626,
+      "swaySpeed": 0.7935,
+      "swayAmp": 0.0144
+    },
+    {
+      "id": "gerbera_08",
+      "variant": "cerulean",
+      "headPos": [
+        1.0258,
+        2.5532,
+        1.0509
+      ],
+      "normal": [
+        0.437,
+        0.7241,
+        0.5336
+      ],
+      "stemMid": [
+        0.4593,
+        1.1716,
+        0.553
+      ],
+      "stemWaist": [
+        0.1029,
+        -0.45,
+        0.0994
+      ],
+      "stemBase": [
+        0.0505,
+        -1.8167,
+        0.0573
+      ],
+      "scale": 1.008,
+      "roll": 1.7416,
+      "outerPetals": 30,
+      "midPetals": 28,
+      "innerPetals": 19,
+      "swayPhase": 0.3806,
+      "swaySpeed": 1.0247,
+      "swayAmp": 0.0218
+    },
+    {
+      "id": "gerbera_09",
+      "variant": "sapphire",
+      "headPos": [
+        -1.0924,
+        2.6283,
+        1.0441
+      ],
+      "normal": [
+        -0.4658,
+        0.7077,
+        0.5313
+      ],
+      "stemMid": [
+        -0.5695,
+        1.2092,
+        0.4384
+      ],
+      "stemWaist": [
+        -0.0479,
+        -0.45,
+        0.0367
+      ],
+      "stemBase": [
+        0.0415,
+        -1.8529,
+        -0.0389
+      ],
+      "scale": 0.9827,
+      "roll": 0.4319,
+      "outerPetals": 30,
+      "midPetals": 27,
+      "innerPetals": 19,
+      "swayPhase": 1.169,
+      "swaySpeed": 0.8632,
+      "swayAmp": 0.0214
+    },
+    {
+      "id": "gerbera_10",
+      "variant": "ivory_white",
+      "headPos": [
+        0.5412,
+        2.8866,
+        -0.4639
+      ],
+      "normal": [
+        0.2647,
+        0.9513,
+        -0.1583
+      ],
+      "stemMid": [
+        0.1994,
+        1.3383,
+        -0.1976
+      ],
+      "stemWaist": [
+        0.0211,
+        -0.45,
+        -0.0467
+      ],
+      "stemBase": [
+        -0.0283,
+        -1.8274,
+        -0.0043
+      ],
+      "scale": 0.9418,
+      "roll": 3.8687,
+      "outerPetals": 36,
+      "midPetals": 28,
+      "innerPetals": 18,
+      "swayPhase": 0.823,
+      "swaySpeed": 0.9655,
+      "swayAmp": 0.0248
+    },
+    {
+      "id": "gerbera_11",
+      "variant": "cerulean",
+      "headPos": [
+        0.4128,
+        2.4233,
+        1.7328
+      ],
+      "normal": [
+        0.1715,
+        0.5599,
+        0.8106
+      ],
+      "stemMid": [
+        0.1771,
+        1.1067,
+        0.7923
+      ],
+      "stemWaist": [
+        0.02,
+        -0.45,
+        0.1373
+      ],
+      "stemBase": [
+        -0.0132,
+        -2.1854,
+        0.0422
+      ],
+      "scale": 0.9113,
+      "roll": 0.2453,
+      "outerPetals": 30,
+      "midPetals": 25,
+      "innerPetals": 21,
+      "swayPhase": 4.9483,
+      "swaySpeed": 0.7151,
+      "swayAmp": 0.0275
+    },
+    {
+      "id": "gerbera_12",
+      "variant": "pearl_white",
+      "headPos": [
+        -1.1285,
+        2.7629,
+        -0.1419
+      ],
+      "normal": [
+        -0.5211,
+        0.8534,
+        0.0103
+      ],
+      "stemMid": [
+        -0.5305,
+        1.2765,
+        -0.116
+      ],
+      "stemWaist": [
+        -0.0906,
+        -0.45,
+        -0.02
+      ],
+      "stemBase": [
+        -0.0192,
+        -2.2324,
+        -0.0007
+      ],
+      "scale": 1.1397,
+      "roll": 6.2535,
+      "outerPetals": 36,
+      "midPetals": 28,
+      "innerPetals": 19,
+      "swayPhase": 4.7539,
+      "swaySpeed": 0.7227,
+      "swayAmp": 0.0199
+    },
+    {
+      "id": "gerbera_13",
+      "variant": "cobalt_velvet",
+      "headPos": [
+        1.3615,
+        2.6383,
+        0.1413
+      ],
+      "normal": [
+        0.6017,
+        0.7857,
+        0.1433
+      ],
+      "stemMid": [
+        0.618,
+        1.2141,
+        0.1106
+      ],
+      "stemWaist": [
+        0.0913,
+        -0.45,
+        0.0001
+      ],
+      "stemBase": [
+        0.0002,
+        -2.2133,
+        0.0
+      ],
+      "scale": 0.9417,
+      "roll": 2.0462,
+      "outerPetals": 32,
+      "midPetals": 25,
+      "innerPetals": 19,
+      "swayPhase": 3.2804,
+      "swaySpeed": 0.9797,
+      "swayAmp": 0.027
+    },
+    {
+      "id": "gerbera_14",
+      "variant": "ivory_white",
+      "headPos": [
+        -0.9425,
+        2.3083,
+        1.5576
+      ],
+      "normal": [
+        -0.3973,
+        0.5334,
+        0.7468
+      ],
+      "stemMid": [
+        -0.5206,
+        1.0492,
+        0.6687
+      ],
+      "stemWaist": [
+        -0.0438,
+        -0.45,
+        0.0432
+      ],
+      "stemBase": [
+        0.0328,
+        -2.0185,
+        -0.0847
+      ],
+      "scale": 0.9635,
+      "roll": 5.8916,
+      "outerPetals": 35,
+      "midPetals": 26,
+      "innerPetals": 20,
+      "swayPhase": 1.4063,
+      "swaySpeed": 1.0549,
+      "swayAmp": 0.028
+    },
+    {
+      "id": "gerbera_15",
+      "variant": "sapphire",
+      "headPos": [
+        -0.2546,
+        2.7104,
+        -0.9454
+      ],
+      "normal": [
+        -0.1151,
+        0.9279,
+        -0.3545
+      ],
+      "stemMid": [
+        -0.122,
+        1.2502,
+        -0.3773
+      ],
+      "stemWaist": [
+        -0.0188,
+        -0.45,
+        -0.0328
+      ],
+      "stemBase": [
+        -0.0034,
+        -2.2797,
+        0.0587
+      ],
+      "scale": 1.0973,
+      "roll": 0.0307,
+      "outerPetals": 32,
+      "midPetals": 27,
+      "innerPetals": 18,
+      "swayPhase": 3.2658,
+      "swaySpeed": 1.0588,
+      "swayAmp": 0.0275
+    },
+    {
+      "id": "gerbera_16",
+      "variant": "pearl_white",
+      "headPos": [
+        1.1062,
+        2.2528,
+        1.4185
+      ],
+      "normal": [
+        0.4842,
+        0.5127,
+        0.709
+      ],
+      "stemMid": [
+        0.5999,
+        1.0214,
+        0.7698
+      ],
+      "stemWaist": [
+        0.0851,
+        -0.45,
+        0.1445
+      ],
+      "stemBase": [
+        0.0102,
+        -2.063,
+        0.0834
+      ],
+      "scale": 0.9913,
+      "roll": 0.8877,
+      "outerPetals": 35,
+      "midPetals": 24,
+      "innerPetals": 21,
+      "swayPhase": 4.9474,
+      "swaySpeed": 0.7802,
+      "swayAmp": 0.0248
+    },
+    {
+      "id": "gerbera_17",
+      "variant": "cerulean",
+      "headPos": [
+        -1.5062,
+        2.458,
+        0.5113
+      ],
+      "normal": [
+        -0.6943,
+        0.646,
+        0.3173
+      ],
+      "stemMid": [
+        -0.7046,
+        1.124,
+        0.3036
+      ],
+      "stemWaist": [
+        -0.1196,
+        -0.45,
+        0.0363
+      ],
+      "stemBase": [
+        -0.0206,
+        -1.8696,
+        0.0156
+      ],
+      "scale": 0.9424,
+      "roll": 5.5406,
+      "outerPetals": 35,
+      "midPetals": 28,
+      "innerPetals": 20,
+      "swayPhase": 4.9049,
+      "swaySpeed": 0.9111,
+      "swayAmp": 0.0235
+    },
+    {
+      "id": "gerbera_18",
+      "variant": "sapphire",
+      "headPos": [
+        1.1282,
+        2.6549,
+        -0.4699
+      ],
+      "normal": [
+        0.57,
+        0.8044,
+        -0.1677
+      ],
+      "stemMid": [
+        0.6247,
+        1.2225,
+        -0.2531
+      ],
+      "stemWaist": [
+        0.1259,
+        -0.45,
+        -0.0294
+      ],
+      "stemBase": [
+        0.0671,
+        -1.8893,
+        0.0236
+      ],
+      "scale": 1.1314,
+      "roll": 3.3893,
+      "outerPetals": 31,
+      "midPetals": 25,
+      "innerPetals": 18,
+      "swayPhase": 5.2583,
+      "swaySpeed": 0.7464,
+      "swayAmp": 0.0172
+    },
+    {
+      "id": "gerbera_19",
+      "variant": "ivory_white",
+      "headPos": [
+        -0.1508,
+        2.0739,
+        1.998
+      ],
+      "normal": [
+        -0.0629,
+        0.3723,
+        0.926
+      ],
+      "stemMid": [
+        -0.0788,
+        0.9319,
+        0.9825
+      ],
+      "stemWaist": [
+        -0.009,
+        -0.45,
+        0.1383
+      ],
+      "stemBase": [
+        0.0023,
+        -2.2685,
+        0.0134
+      ],
+      "scale": 1.0381,
+      "roll": 5.7792,
+      "outerPetals": 32,
+      "midPetals": 27,
+      "innerPetals": 20,
+      "swayPhase": 5.8661,
+      "swaySpeed": 0.8681,
+      "swayAmp": 0.0228
+    },
+    {
+      "id": "gerbera_20",
+      "variant": "cerulean",
+      "headPos": [
+        -1.0343,
+        2.5577,
+        -0.7473
+      ],
+      "normal": [
+        -0.5068,
+        0.8099,
+        -0.2953
+      ],
+      "stemMid": [
+        -0.5406,
+        1.1738,
+        -0.3354
+      ],
+      "stemWaist": [
+        -0.046,
+        -0.45,
+        -0.1009
+      ],
+      "stemBase": [
+        0.0407,
+        -2.1553,
+        -0.0605
+      ],
+      "scale": 0.926,
+      "roll": 6.2827,
+      "outerPetals": 30,
+      "midPetals": 28,
+      "innerPetals": 22,
+      "swayPhase": 3.4084,
+      "swaySpeed": 1.0237,
+      "swayAmp": 0.0263
+    },
+    {
+      "id": "gerbera_21",
+      "variant": "pearl_white",
+      "headPos": [
+        1.642,
+        2.3067,
+        0.4921
+      ],
+      "normal": [
+        0.759,
+        0.5725,
+        0.31
+      ],
+      "stemMid": [
+        0.869,
+        1.0483,
+        0.2912
+      ],
+      "stemWaist": [
+        0.1055,
+        -0.45,
+        0.0155
+      ],
+      "stemBase": [
+        -0.0148,
+        -1.8573,
+        -0.0143
+      ],
+      "scale": 0.9552,
+      "roll": 1.6545,
+      "outerPetals": 34,
+      "midPetals": 27,
+      "innerPetals": 20,
+      "swayPhase": 4.9155,
+      "swaySpeed": 0.7411,
+      "swayAmp": 0.0206
+    },
+    {
+      "id": "gerbera_22",
+      "variant": "cobalt_velvet",
+      "headPos": [
+        -1.2899,
+        2.0776,
+        1.3647
+      ],
+      "normal": [
+        -0.5832,
+        0.4045,
+        0.7044
+      ],
+      "stemMid": [
+        -0.6624,
+        0.9338,
+        0.6311
+      ],
+      "stemWaist": [
+        -0.0795,
+        -0.45,
+        0.1204
+      ],
+      "stemBase": [
+        0.0217,
+        -2.1999,
+        0.049
+      ],
+      "scale": 1.1224,
+      "roll": 5.0616,
+      "outerPetals": 30,
+      "midPetals": 27,
+      "innerPetals": 22,
+      "swayPhase": 3.0625,
+      "swaySpeed": 0.7737,
+      "swayAmp": 0.0215
+    },
+    {
+      "id": "gerbera_23",
+      "variant": "ivory_white",
+      "headPos": [
+        0.452,
+        2.5896,
+        -1.245
+      ],
+      "normal": [
+        0.2147,
+        0.8264,
+        -0.5206
+      ],
+      "stemMid": [
+        0.1775,
+        1.1898,
+        -0.6222
+      ],
+      "stemWaist": [
+        0.0367,
+        -0.45,
+        -0.1287
+      ],
+      "stemBase": [
+        0.0108,
+        -2.2893,
+        -0.0581
+      ],
+      "scale": 0.918,
+      "roll": 0.6636,
+      "outerPetals": 36,
+      "midPetals": 27,
+      "innerPetals": 22,
+      "swayPhase": 5.3172,
+      "swaySpeed": 0.9003,
+      "swayAmp": 0.0247
+    },
+    {
+      "id": "gerbera_24",
+      "variant": "sapphire",
+      "headPos": [
+        0.9378,
+        1.9519,
+        1.7044
+      ],
+      "normal": [
+        0.4202,
+        0.3103,
+        0.8527
+      ],
+      "stemMid": [
+        0.4568,
+        0.8709,
+        0.7946
+      ],
+      "stemWaist": [
+        0.0902,
+        -0.45,
+        0.164
+      ],
+      "stemBase": [
+        0.0329,
+        -2.1054,
+        0.076
+      ],
+      "scale": 1.0944,
+      "roll": 4.1034,
+      "outerPetals": 30,
+      "midPetals": 25,
+      "innerPetals": 19,
+      "swayPhase": 1.8858,
+      "swaySpeed": 0.9689,
+      "swayAmp": 0.016
+    },
+    {
+      "id": "gerbera_25",
+      "variant": "pearl_white",
+      "headPos": [
+        -1.6992,
+        2.3293,
+        -0.268
+      ],
+      "normal": [
+        -0.7828,
+        0.6208,
+        -0.0433
+      ],
+      "stemMid": [
+        -0.8965,
+        1.0596,
+        -0.1555
+      ],
+      "stemWaist": [
+        -0.1063,
+        -0.45,
+        -0.0195
+      ],
+      "stemBase": [
+        0.0101,
+        -2.0124,
+        0.0117
+      ],
+      "scale": 0.9622,
+      "roll": 2.9843,
+      "outerPetals": 32,
+      "midPetals": 26,
+      "innerPetals": 20,
+      "swayPhase": 4.0338,
+      "swaySpeed": 0.8081,
+      "swayAmp": 0.0247
+    },
+    {
+      "id": "gerbera_26",
+      "variant": "cerulean",
+      "headPos": [
+        1.6261,
+        2.3124,
+        -0.36
+      ],
+      "normal": [
+        0.7799,
+        0.6186,
+        -0.0954
+      ],
+      "stemMid": [
+        0.7917,
+        1.0512,
+        -0.1157
+      ],
+      "stemWaist": [
+        0.1779,
+        -0.45,
+        -0.0559
+      ],
+      "stemBase": [
+        0.1028,
+        -2.2208,
+        -0.0334
+      ],
+      "scale": 1.1142,
+      "roll": 2.0444,
+      "outerPetals": 36,
+      "midPetals": 26,
+      "innerPetals": 20,
+      "swayPhase": 3.0451,
+      "swaySpeed": 0.9109,
+      "swayAmp": 0.0145
+    },
+    {
+      "id": "gerbera_27",
+      "variant": "sapphire",
+      "headPos": [
+        -0.6822,
+        1.8348,
+        2.0748
+      ],
+      "normal": [
+        -0.2756,
+        0.2276,
+        0.9339
+      ],
+      "stemMid": [
+        -0.301,
+        0.8124,
+        0.9384
+      ],
+      "stemWaist": [
+        -0.0417,
+        -0.45,
+        0.0653
+      ],
+      "stemBase": [
+        0.0065,
+        -1.859,
+        -0.1002
+      ],
+      "scale": 0.9257,
+      "roll": 4.9419,
+      "outerPetals": 32,
+      "midPetals": 26,
+      "innerPetals": 20,
+      "swayPhase": 1.6284,
+      "swaySpeed": 1.0098,
+      "swayAmp": 0.0246
+    },
+    {
+      "id": "gerbera_28",
+      "variant": "ivory_white",
+      "headPos": [
+        -0.7108,
+        2.3909,
+        -1.2681
+      ],
+      "normal": [
+        -0.3584,
+        0.7383,
+        -0.5714
+      ],
+      "stemMid": [
+        -0.4047,
+        1.0904,
+        -0.625
+      ],
+      "stemWaist": [
+        -0.0378,
+        -0.45,
+        -0.1084
+      ],
+      "stemBase": [
+        0.0171,
+        -1.8131,
+        -0.0182
+      ],
+      "scale": 1.0857,
+      "roll": 5.0824,
+      "outerPetals": 31,
+      "midPetals": 25,
+      "innerPetals": 20,
+      "swayPhase": 0.507,
+      "swaySpeed": 0.9713,
+      "swayAmp": 0.0252
+    },
+    {
+      "id": "gerbera_29",
+      "variant": "cerulean",
+      "headPos": [
+        1.7657,
+        1.9841,
+        1.0451
+      ],
+      "normal": [
+        0.7703,
+        0.3298,
+        0.5458
+      ],
+      "stemMid": [
+        0.9214,
+        0.887,
+        0.5814
+      ],
+      "stemWaist": [
+        0.1866,
+        -0.45,
+        0.0744
+      ],
+      "stemBase": [
+        0.1044,
+        -2.1421,
+        0.0206
+      ],
+      "scale": 0.9956,
+      "roll": 2.2875,
+      "outerPetals": 30,
+      "midPetals": 26,
+      "innerPetals": 21,
+      "swayPhase": 4.4865,
+      "swaySpeed": 1.0182,
+      "swayAmp": 0.0194
+    },
+    {
+      "id": "gerbera_30",
+      "variant": "pearl_white",
+      "headPos": [
+        -1.7234,
+        1.9794,
+        0.9076
+      ],
+      "normal": [
+        -0.7989,
+        0.3242,
+        0.5067
+      ],
+      "stemMid": [
+        -0.8646,
+        0.8847,
+        0.4884
+      ],
+      "stemWaist": [
+        -0.2029,
+        -0.45,
+        0.0761
+      ],
+      "stemBase": [
+        -0.1242,
+        -2.1262,
+        0.0332
+      ],
+      "scale": 1.0667,
+      "roll": 1.325,
+      "outerPetals": 32,
+      "midPetals": 26,
+      "innerPetals": 22,
+      "swayPhase": 1.7109,
+      "swaySpeed": 0.8097,
+      "swayAmp": 0.0234
+    },
+    {
+      "id": "gerbera_31",
+      "variant": "cobalt_velvet",
+      "headPos": [
+        1.0962,
+        2.2854,
+        -1.1264
+      ],
+      "normal": [
+        0.5619,
+        0.6525,
+        -0.5084
+      ],
+      "stemMid": [
+        0.5652,
+        1.0377,
+        -0.5516
+      ],
+      "stemWaist": [
+        0.1203,
+        -0.45,
+        -0.0652
+      ],
+      "stemBase": [
+        0.0682,
+        -2.175,
+        0.0355
+      ],
+      "scale": 1.0601,
+      "roll": 1.5559,
+      "outerPetals": 31,
+      "midPetals": 25,
+      "innerPetals": 20,
+      "swayPhase": 2.6969,
+      "swaySpeed": 0.7273,
+      "swayAmp": 0.0271
+    },
+    {
+      "id": "gerbera_32",
+      "variant": "ivory_white",
+      "headPos": [
+        0.2628,
+        1.6667,
+        2.2864
+      ],
+      "normal": [
+        0.1004,
+        0.2218,
+        0.9699
+      ],
+      "stemMid": [
+        0.1667,
+        0.7283,
+        1.1308
+      ],
+      "stemWaist": [
+        0.0177,
+        -0.45,
+        0.1232
+      ],
+      "stemBase": [
+        0.0009,
+        -2.1132,
+        -0.0258
+      ],
+      "scale": 1.1418,
+      "roll": 4.9389,
+      "outerPetals": 34,
+      "midPetals": 28,
+      "innerPetals": 20,
+      "swayPhase": 4.9436,
+      "swaySpeed": 0.9027,
+      "swayAmp": 0.0271
+    },
+    {
+      "id": "gerbera_33",
+      "variant": "sapphire",
+      "headPos": [
+        -1.397,
+        2.1867,
+        -0.9319
+      ],
+      "normal": [
+        -0.7123,
+        0.5742,
+        -0.4037
+      ],
+      "stemMid": [
+        -0.6155,
+        0.9884,
+        -0.521
+      ],
+      "stemWaist": [
+        -0.1048,
+        -0.45,
+        -0.1244
+      ],
+      "stemBase": [
+        -0.0118,
+        -1.8001,
+        -0.0771
+      ],
+      "scale": 1.1592,
+      "roll": 4.8902,
+      "outerPetals": 35,
+      "midPetals": 26,
+      "innerPetals": 22,
+      "swayPhase": 3.4014,
+      "swaySpeed": 0.8573,
+      "swayAmp": 0.0225
+    },
+    {
+      "id": "gerbera_34",
+      "variant": "pearl_white",
+      "headPos": [
+        1.8415,
+        1.9941,
+        0.0647
+      ],
+      "normal": [
+        0.9182,
+        0.3803,
+        0.1111
+      ],
+      "stemMid": [
+        0.9085,
+        0.892,
+        0.0476
+      ],
+      "stemWaist": [
+        0.119,
+        -0.45,
+        -0.0072
+      ],
+      "stemBase": [
+        -0.0211,
+        -2.2452,
+        -0.0027
+      ],
+      "scale": 0.9152,
+      "roll": 3.8165,
+      "outerPetals": 36,
+      "midPetals": 24,
+      "innerPetals": 22,
+      "swayPhase": 5.8805,
+      "swaySpeed": 0.8824,
+      "swayAmp": 0.0174
+    },
+    {
+      "id": "gerbera_35",
+      "variant": "cerulean",
+      "headPos": [
+        -1.3277,
+        1.6741,
+        1.6246
+      ],
+      "normal": [
+        -0.5709,
+        0.2302,
+        0.7881
+      ],
+      "stemMid": [
+        -0.6023,
+        0.7321,
+        0.8409
+      ],
+      "stemWaist": [
+        -0.045,
+        -0.45,
+        0.1065
+      ],
+      "stemBase": [
+        0.0758,
+        -2.0489,
+        0.0024
+      ],
+      "scale": 0.9336,
+      "roll": 3.0928,
+      "outerPetals": 33,
+      "midPetals": 28,
+      "innerPetals": 18,
+      "swayPhase": 1.0208,
+      "swaySpeed": 0.9413,
+      "swayAmp": 0.0156
+    },
+    {
+      "id": "gerbera_36",
+      "variant": "sapphire",
+      "headPos": [
+        0.0086,
+        2.2362,
+        -1.5534
+      ],
+      "normal": [
+        0.0047,
+        0.6279,
+        -0.7783
+      ],
+      "stemMid": [
+        -0.0565,
+        1.0131,
+        -0.8872
+      ],
+      "stemWaist": [
+        0.0006,
+        -0.45,
+        -0.2006
+      ],
+      "stemBase": [
+        0.0,
+        -2.2085,
+        -0.1244
+      ],
+      "scale": 1.1272,
+      "roll": 4.8651,
+      "outerPetals": 34,
+      "midPetals": 24,
+      "innerPetals": 21,
+      "swayPhase": 5.6134,
+      "swaySpeed": 1.0387,
+      "swayAmp": 0.0208
+    }
+  ],
+  "foliage": [
+    {
+      "id": "foliage_00",
+      "kind": "salal",
+      "tipPos": [
+        2.2875,
+        1.041,
+        -0.0004
+      ],
+      "waistPos": [
+        0.2197,
+        -0.4,
+        -0.0116
+      ],
+      "scale": 0.9681,
+      "roll": 0.1906,
+      "swayPhase": 5.2399
+    },
+    {
+      "id": "foliage_01",
+      "kind": "eucalyptus",
+      "tipPos": [
+        1.9947,
+        0.6874,
+        0.6323
+      ],
+      "waistPos": [
+        0.2131,
+        -0.4,
+        0.0547
+      ],
+      "scale": 1.0157,
+      "roll": 0.2867,
+      "swayPhase": 3.7349
+    },
+    {
+      "id": "foliage_02",
+      "kind": "eucalyptus",
+      "tipPos": [
+        1.8715,
+        0.877,
+        1.3331
+      ],
+      "waistPos": [
+        0.1846,
+        -0.4,
+        0.1197
+      ],
+      "scale": 1.2032,
+      "roll": 0.3686,
+      "swayPhase": 1.6311
+    },
+    {
+      "id": "foliage_03",
+      "kind": "salal",
+      "tipPos": [
+        1.3147,
+        0.861,
+        2.0657
+      ],
+      "waistPos": [
+        0.1232,
+        -0.4,
+        0.1823
+      ],
+      "scale": 0.9342,
+      "roll": 1.2309,
+      "swayPhase": 5.2961
+    },
+    {
+      "id": "foliage_04",
+      "kind": "eucalyptus",
+      "tipPos": [
+        0.7875,
+        0.6895,
+        2.2175
+      ],
+      "waistPos": [
+        0.0773,
+        -0.4,
+        0.206
+      ],
+      "scale": 1.1441,
+      "roll": 1.4415,
+      "swayPhase": 0.9631
+    },
+    {
+      "id": "foliage_05",
+      "kind": "eucalyptus",
+      "tipPos": [
+        0.0516,
+        0.8217,
+        2.2298
+      ],
+      "waistPos": [
+        0.0054,
+        -0.4,
+        0.2199
+      ],
+      "scale": 1.1767,
+      "roll": 1.3009,
+      "swayPhase": 1.8277
+    },
+    {
+      "id": "foliage_06",
+      "kind": "salal",
+      "tipPos": [
+        -0.4394,
+        0.9031,
+        2.3537
+      ],
+      "waistPos": [
+        -0.0425,
+        -0.4,
+        0.2159
+      ],
+      "scale": 1.0644,
+      "roll": 1.8307,
+      "swayPhase": 0.5828
+    },
+    {
+      "id": "foliage_07",
+      "kind": "eucalyptus",
+      "tipPos": [
+        -1.006,
+        0.8383,
+        2.0378
+      ],
+      "waistPos": [
+        -0.1022,
+        -0.4,
+        0.1948
+      ],
+      "scale": 1.118,
+      "roll": 2.0981,
+      "swayPhase": 0.0318
+    },
+    {
+      "id": "foliage_08",
+      "kind": "eucalyptus",
+      "tipPos": [
+        -1.7182,
+        1.3351,
+        1.7018
+      ],
+      "waistPos": [
+        -0.1619,
+        -0.4,
+        0.149
+      ],
+      "scale": 0.9736,
+      "roll": 2.6948,
+      "swayPhase": 4.3285
+    },
+    {
+      "id": "foliage_09",
+      "kind": "salal",
+      "tipPos": [
+        -1.9175,
+        1.2597,
+        1.4503
+      ],
+      "waistPos": [
+        -0.1808,
+        -0.4,
+        0.1254
+      ],
+      "scale": 0.885,
+      "roll": 2.5705,
+      "swayPhase": 0.1084
+    },
+    {
+      "id": "foliage_10",
+      "kind": "eucalyptus",
+      "tipPos": [
+        -2.4825,
+        1.2739,
+        0.4924
+      ],
+      "waistPos": [
+        -0.2176,
+        -0.4,
+        0.0326
+      ],
+      "scale": 0.9081,
+      "roll": 2.7229,
+      "swayPhase": 3.1324
+    },
+    {
+      "id": "foliage_11",
+      "kind": "eucalyptus",
+      "tipPos": [
+        -2.1483,
+        0.7155,
+        0.0386
+      ],
+      "waistPos": [
+        -0.2198,
+        -0.4,
+        -0.0083
+      ],
+      "scale": 1.1544,
+      "roll": 3.0722,
+      "swayPhase": 1.3164
+    },
+    {
+      "id": "foliage_12",
+      "kind": "salal",
+      "tipPos": [
+        -1.8974,
+        0.7933,
+        -0.7363
+      ],
+      "waistPos": [
+        -0.2005,
+        -0.4,
+        -0.0905
+      ],
+      "scale": 1.1537,
+      "roll": 3.3834,
+      "swayPhase": 0.2162
+    },
+    {
+      "id": "foliage_13",
+      "kind": "eucalyptus",
+      "tipPos": [
+        -1.7496,
+        0.6619,
+        -1.3692
+      ],
+      "waistPos": [
+        -0.1675,
+        -0.4,
+        -0.1426
+      ],
+      "scale": 0.8748,
+      "roll": 3.6597,
+      "swayPhase": 4.0305
+    },
+    {
+      "id": "foliage_14",
+      "kind": "eucalyptus",
+      "tipPos": [
+        -1.0537,
+        1.824,
+        -1.2749
+      ],
+      "waistPos": [
+        -0.1326,
+        -0.4,
+        -0.1755
+      ],
+      "scale": 0.9714,
+      "roll": 4.2356,
+      "swayPhase": 1.1916
+    },
+    {
+      "id": "foliage_15",
+      "kind": "salal",
+      "tipPos": [
+        -0.4935,
+        2.0939,
+        -1.0568
+      ],
+      "waistPos": [
+        -0.0851,
+        -0.4,
+        -0.2029
+      ],
+      "scale": 1.0155,
+      "roll": 4.5312,
+      "swayPhase": 4.3742
+    },
+    {
+      "id": "foliage_16",
+      "kind": "eucalyptus",
+      "tipPos": [
+        -0.2039,
+        1.7457,
+        -1.0422
+      ],
+      "waistPos": [
+        -0.038,
+        -0.4,
+        -0.2167
+      ],
+      "scale": 1.0133,
+      "roll": 4.4497,
+      "swayPhase": 6.108
+    },
+    {
+      "id": "foliage_17",
+      "kind": "eucalyptus",
+      "tipPos": [
+        0.0643,
+        1.4394,
+        -1.0479
+      ],
+      "waistPos": [
+        0.0121,
+        -0.4,
+        -0.2197
+      ],
+      "scale": 0.9316,
+      "roll": 4.5396,
+      "swayPhase": 1.9677
+    },
+    {
+      "id": "foliage_18",
+      "kind": "salal",
+      "tipPos": [
+        0.682,
+        2.1938,
+        -1.5884
+      ],
+      "waistPos": [
+        0.0816,
+        -0.4,
+        -0.2043
+      ],
+      "scale": 1.1488,
+      "roll": 5.1347,
+      "swayPhase": 5.5052
+    },
+    {
+      "id": "foliage_19",
+      "kind": "eucalyptus",
+      "tipPos": [
+        1.0148,
+        1.3647,
+        -1.4148
+      ],
+      "waistPos": [
+        0.1213,
+        -0.4,
+        -0.1835
+      ],
+      "scale": 0.9612,
+      "roll": 5.0691,
+      "swayPhase": 5.1797
+    },
+    {
+      "id": "foliage_20",
+      "kind": "eucalyptus",
+      "tipPos": [
+        1.2464,
+        1.6907,
+        -0.8053
+      ],
+      "waistPos": [
+        0.1766,
+        -0.4,
+        -0.1311
+      ],
+      "scale": 1.2492,
+      "roll": 5.8303,
+      "swayPhase": 1.2418
+    },
+    {
+      "id": "foliage_21",
+      "kind": "salal",
+      "tipPos": [
+        1.3603,
+        1.3761,
+        -0.3782
+      ],
+      "waistPos": [
+        0.2066,
+        -0.4,
+        -0.0757
+      ],
+      "scale": 0.9372,
+      "roll": 5.9699,
+      "swayPhase": 2.5164
+    }
+  ],
+  "babysBreath": [
+    {
+      "id": "gypso_00",
+      "pos": [
+        0.2349,
+        2.9378,
+        0.4201
+      ],
+      "normal": [
+        0.1049634858297352,
+        0.955109324152003,
+        0.2770358199951317
+      ],
+      "sprigCount": 10,
+      "scale": 1.0285,
+      "swayPhase": 0.1997
+    },
+    {
+      "id": "gypso_01",
+      "pos": [
+        -0.5347,
+        2.8934,
+        0.0442
+      ],
+      "normal": [
+        -0.24589063615204354,
+        0.9627684607004942,
+        0.11231511978867458
+      ],
+      "sprigCount": 10,
+      "scale": 1.1646,
+      "swayPhase": 1.9351
+    },
+    {
+      "id": "gypso_02",
+      "pos": [
+        0.5605,
+        2.849,
+        -0.2583
+      ],
+      "normal": [
+        0.26373556738711507,
+        0.9642043643566873,
+        -0.02744984973570918
+      ],
+      "sprigCount": 7,
+      "scale": 1.16,
+      "swayPhase": 0.0799
+    },
+    {
+      "id": "gypso_03",
+      "pos": [
+        -0.2429,
+        2.8046,
+        0.974
+      ],
+      "normal": [
+        -0.10397388460092223,
+        0.8582298821654458,
+        0.5026240152233862
+      ],
+      "sprigCount": 8,
+      "scale": 1.0939,
+      "swayPhase": 4.9878
+    },
+    {
+      "id": "gypso_04",
+      "pos": [
+        -0.5877,
+        2.7602,
+        -0.5293
+      ],
+      "normal": [
+        -0.28355004535872996,
+        0.9457088431343114,
+        -0.15885262287612611
+      ],
+      "sprigCount": 7,
+      "scale": 0.8738,
+      "swayPhase": 5.9235
+    },
+    {
+      "id": "gypso_05",
+      "pos": [
+        0.9054,
+        2.7158,
+        0.6026
+      ],
+      "normal": [
+        0.3995852086934675,
+        0.845491553886647,
+        0.354225483696107
+      ],
+      "sprigCount": 8,
+      "scale": 0.9129,
+      "swayPhase": 1.3949
+    },
+    {
+      "id": "gypso_06",
+      "pos": [
+        -1.0943,
+        2.6714,
+        0.7814
+      ],
+      "normal": [
+        -0.45985858128141127,
+        0.7864098956447386,
+        0.4124191572343347
+      ],
+      "sprigCount": 11,
+      "scale": 0.8562,
+      "swayPhase": 4.656
+    },
+    {
+      "id": "gypso_07",
+      "pos": [
+        0.5761,
+        2.627,
+        -0.9812
+      ],
+      "normal": [
+        0.2784522696412251,
+        0.8831046821159783,
+        -0.3776115119491026
+      ],
+      "sprigCount": 8,
+      "scale": 1.0488,
+      "swayPhase": 4.3219
+    },
+    {
+      "id": "gypso_08",
+      "pos": [
+        0.6419,
+        2.5826,
+        1.2389
+      ],
+      "normal": [
+        0.26980776527170186,
+        0.7492731666034408,
+        0.6048086404865117
+      ],
+      "sprigCount": 8,
+      "scale": 0.8882,
+      "swayPhase": 4.5548
+    },
+    {
+      "id": "gypso_09",
+      "pos": [
+        -1.317,
+        2.5382,
+        -0.4891
+      ],
+      "normal": [
+        -0.5986661531478923,
+        0.7901440673430739,
+        -0.13141989924531305
+      ],
+      "sprigCount": 8,
+      "scale": 1.1565,
+      "swayPhase": 1.9327
+    },
+    {
+      "id": "gypso_10",
+      "pos": [
+        1.5583,
+        2.4938,
+        -0.1474
+      ],
+      "normal": [
+        0.6768708523095739,
+        0.7357465199821592,
+        0.02286717358689778
+      ],
+      "sprigCount": 8,
+      "scale": 1.0435,
+      "swayPhase": 4.0103
+    },
+    {
+      "id": "gypso_11",
+      "pos": [
+        -0.9656,
+        2.4494,
+        1.4389
+      ],
+      "normal": [
+        -0.3835109186127312,
+        0.6551158387220745,
+        0.650955154492452
+      ],
+      "sprigCount": 11,
+      "scale": 0.864,
+      "swayPhase": 6.1168
+    },
+    {
+      "id": "gypso_12",
+      "pos": [
+        -0.1467,
+        2.405,
+        -1.5166
+      ],
+      "normal": [
+        -0.07050522365051722,
+        0.7712235565929646,
+        -0.6326478002760216
+      ],
+      "sprigCount": 11,
+      "scale": 0.871,
+      "swayPhase": 3.6667
+    },
+    {
+      "id": "gypso_13",
+      "pos": [
+        1.2383,
+        2.3606,
+        0.8322
+      ],
+      "normal": [
+        0.5519011381374256,
+        0.6955454680117833,
+        0.4600235164107197
+      ],
+      "sprigCount": 11,
+      "scale": 0.8819,
+      "swayPhase": 2.6938
+    },
+    {
+      "id": "gypso_14",
+      "pos": [
+        -1.6044,
+        2.3162,
+        0.0999
+      ],
+      "normal": [
+        -0.7201834648474782,
+        0.6805988476616256,
+        0.13461420995551895
+      ],
+      "sprigCount": 9,
+      "scale": 1.0189,
+      "swayPhase": 5.8941
+    },
+    {
+      "id": "gypso_15",
+      "pos": [
+        1.3221,
+        2.2718,
+        -1.1884
+      ],
+      "normal": [
+        0.5978096109394034,
+        0.6654992803387598,
+        -0.4469165212174103
+      ],
+      "sprigCount": 11,
+      "scale": 1.0029,
+      "swayPhase": 0.8991
+    },
+    {
+      "id": "gypso_16",
+      "pos": [
+        -0.0721,
+        2.2274,
+        2.0036
+      ],
+      "normal": [
+        -0.027440045956292267,
+        0.5434565684391022,
+        0.8389886781705174
+      ],
+      "sprigCount": 8,
+      "scale": 0.9505,
+      "swayPhase": 4.8294
+    },
+    {
+      "id": "gypso_17",
+      "pos": [
+        -1.4062,
+        2.183,
+        -0.9732
+      ],
+      "normal": [
+        -0.6637848363596338,
+        0.6528348406857375,
+        -0.3649607674885646
+      ],
+      "sprigCount": 10,
+      "scale": 0.8796,
+      "swayPhase": 2.4128
+    },
+    {
+      "id": "gypso_18",
+      "pos": [
+        1.8259,
+        2.1386,
+        0.1324
+      ],
+      "normal": [
+        0.797927660112318,
+        0.5849828811601568,
+        0.14528068686939402
+      ],
+      "sprigCount": 9,
+      "scale": 1.1113,
+      "swayPhase": 5.6828
+    },
+    {
+      "id": "gypso_19",
+      "pos": [
+        -1.2249,
+        2.0942,
+        1.2818
+      ],
+      "normal": [
+        -0.5285153315856872,
+        0.5584389139444776,
+        0.6393883981363624
+      ],
+      "sprigCount": 7,
+      "scale": 0.9869,
+      "swayPhase": 5.7764
+    },
+    {
+      "id": "gypso_20",
+      "pos": [
+        0.1091,
+        2.0498,
+        -1.914
+      ],
+      "normal": [
+        0.05134167138484381,
+        0.5884043215292135,
+        -0.8069351815264697
+      ],
+      "sprigCount": 8,
+      "scale": 1.1466,
+      "swayPhase": 3.6842
+    },
+    {
+      "id": "gypso_21",
+      "pos": [
+        1.2205,
+        2.0054,
+        1.711
+      ],
+      "normal": [
+        0.475264447889224,
+        0.4693978955085507,
+        0.7441702226404218
+      ],
+      "sprigCount": 7,
+      "scale": 1.1389,
+      "swayPhase": 0.1564
+    },
+    {
+      "id": "gypso_22",
+      "pos": [
+        -1.6993,
+        1.961,
+        -0.6045
+      ],
+      "normal": [
+        -0.8101959971723736,
+        0.5535311439075067,
+        -0.19283598961373907
+      ],
+      "sprigCount": 8,
+      "scale": 0.8533,
+      "swayPhase": 5.7474
+    },
+    {
+      "id": "gypso_23",
+      "pos": [
+        1.7229,
+        1.9166,
+        -0.9868
+      ],
+      "normal": [
+        0.783597327945351,
+        0.507847556104138,
+        -0.3578632244251432
+      ],
+      "sprigCount": 11,
+      "scale": 0.9843,
+      "swayPhase": 2.6955
+    },
+    {
+      "id": "gypso_24",
+      "pos": [
+        -0.3708,
+        1.8722,
+        1.9272
+      ],
+      "normal": [
+        -0.15379253080263303,
+        0.44474621812454146,
+        0.8823540439830482
+      ],
+      "sprigCount": 11,
+      "scale": 0.9132,
+      "swayPhase": 1.5363
+    },
+    {
+      "id": "gypso_25",
+      "pos": [
+        -0.9613,
+        1.8278,
+        -1.7763
+      ],
+      "normal": [
+        -0.4549355630913064,
+        0.4863816725596621,
+        -0.7459668236810949
+      ],
+      "sprigCount": 9,
+      "scale": 1.1843,
+      "swayPhase": 2.9245
+    }
+  ]
+}
